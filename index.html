@@ -1,0 +1,122 @@
+<!doctype html>
+<html>
+  <head>
+    <title>Spotify Clone</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+  <link rel="stylesheet" href="style.css" />
+  <body>
+    <div class="container">
+      <aside class="sidebar">
+        <div class="sidebar-top">
+          <div class="logo">
+            <img src="images/spotify-logo.png" alt="" />
+          </div>
+
+          <ul class="menu">
+            <li class="active">
+              <i class="fa-solid fa-house"></i>
+              Home
+            </li>
+
+            <li>
+              <i class="fa-solid fa-magnifying-glass"></i>
+              Search
+            </li>
+          </ul>
+        </div>
+
+        <div class="library">
+          <div class="library-header">
+            <span>Your Library</span>
+            <i class="fa-solid fa-plus"></i>
+          </div>
+
+          <div class="playlist-box">
+            <h4>Create your first playlist</h4>
+            <p>It's easy, we'll help you.</p>
+            <button>Create playlist</button>
+          </div>
+
+          <div class="playlist-box">
+            <h4>Let's find some podcasts</h4>
+            <p>We'll keep you updated.</p>
+            <button>Browse podcasts</button>
+          </div>
+        </div>
+      </aside>
+
+      <div class="main">
+        <nav class="navbar">
+          <div class="nav-left">
+            <button class="circle-btn">←</button>
+
+            <button class="circle-btn">→</button>
+          </div>
+
+          <div class="nav-right">
+            <button class="signup-btn">Sign up</button>
+
+            <button class="login-btn">Log in</button>
+          </div>
+        </nav>
+
+        <main class="content">
+          <section class="trending">
+            <div class="section-header">
+              <h2>Trending Songs</h2>
+              <a href="#">Show all</a>
+            </div>
+
+            <div class="card-container">
+              <div class="card">
+                <div class="img-box">
+                  <img src="images/blinding_lights.jpg" />
+
+                  <button class="play-btn">▶</button>
+                </div>
+
+                <h4>Blinding Lights</h4>
+                <p>The Weeknd</p>
+              </div>
+
+              <div class="card">
+                <div class="img-box">
+                <img src="images/shape_of_you.jpg" alt="" />
+                <button class="play-btn">▶</button>
+                </div>
+                <h4>Shape of You</h4>
+                <p>Ed Sheeran</p>
+              </div>
+
+              <div class="card">
+               <div class="img-box">
+                <img src="images/starboy.jpg" alt="" />
+                <button class="play-btn">▶</button>
+                </div>
+                <h4>Starboy</h4>
+                <p>The Weeknd</p>
+              </div>
+
+              <div class="card">
+                <div class="img-box">
+                <img src="images/believer.jpg" alt="" />
+                <button class="play-btn">▶</button>
+                </div>
+                <h4>Believer</h4>
+                <p>Imagine Dragons</p>
+              </div>
+            </div>
+          </section>
+        </main>
+      </div>
+    </div>
+  </body>
+</html>
